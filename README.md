@@ -50,6 +50,6 @@ The game has an Autotools-based buildsystem and can be compiled by running `./au
 For extended information, dependencies, OS-specific notes and configure flags, see [COMPILING.md](COMPILING.md).
 
 ### 6. Making a release
-See [RELEASING.md](RELEASING.md)
-
-Other useful documents for maintainers: [pipeline info](PIPELINE.md).
+See [RELEASING.md](RELEASING.md) for the release procedure, the
+[build workflow](.github/workflows/main.yml) for packaging, and the
+[video workflow](.github/workflows/video.yml) for the optional libmpv checks.
